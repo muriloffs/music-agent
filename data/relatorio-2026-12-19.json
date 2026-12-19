@@ -1,0 +1,3477 @@
+{
+  "relatorio_data": "2026-12-19",
+  "periodo_inicio": "2026-12-13",
+  "periodo_fim": "2026-12-19",
+  "versao_schema": "1.0",
+  "nicho": "indie/art-rock anglo-americano + dose BR + consensus",
+  "fontes_usadas": [
+    {
+      "id": "stereogum",
+      "status": "ok",
+      "items_brutos": 40
+    },
+    {
+      "id": "quietus",
+      "status": "ok",
+      "items_brutos": 32
+    },
+    {
+      "id": "bandcamp_daily",
+      "status": "ok",
+      "items_brutos": 0
+    },
+    {
+      "id": "aquarium_drunkard",
+      "status": "ok",
+      "items_brutos": 15
+    },
+    {
+      "id": "scream_yell",
+      "status": "ok",
+      "items_brutos": 10
+    },
+    {
+      "id": "the_wire",
+      "status": "ok",
+      "items_brutos": 92
+    },
+    {
+      "id": "line_of_best_fit",
+      "status": "ok",
+      "items_brutos": 10
+    },
+    {
+      "id": "npr_music",
+      "status": "ok",
+      "items_brutos": 10
+    },
+    {
+      "id": "gorilla_vs_bear",
+      "status": "ok",
+      "items_brutos": 35
+    },
+    {
+      "id": "loud_and_quiet",
+      "status": "ok",
+      "items_brutos": 10
+    },
+    {
+      "id": "fact_mag",
+      "status": "ok",
+      "items_brutos": 30
+    },
+    {
+      "id": "crack_magazine",
+      "status": "ok",
+      "items_brutos": 99
+    },
+    {
+      "id": "pitchfork_news",
+      "status": "ok",
+      "items_brutos": 30
+    },
+    {
+      "id": "pitchfork_reviews",
+      "status": "ok",
+      "items_brutos": 30
+    },
+    {
+      "id": "hearing_things",
+      "status": "ok",
+      "items_brutos": 15
+    },
+    {
+      "id": "diy_mag",
+      "status": "ok",
+      "items_brutos": 50
+    },
+    {
+      "id": "consequence",
+      "status": "ok",
+      "items_brutos": 0
+    },
+    {
+      "id": "brooklyn_vegan",
+      "status": "ok",
+      "items_brutos": 15
+    },
+    {
+      "id": "guardian_music",
+      "status": "ok",
+      "items_brutos": 0
+    },
+    {
+      "id": "paste_music",
+      "status": "ok",
+      "items_brutos": 10
+    },
+    {
+      "id": "fader",
+      "status": "ok",
+      "items_brutos": 20
+    },
+    {
+      "id": "volume_morto",
+      "status": "ok",
+      "items_brutos": 0
+    },
+    {
+      "id": "musica_instantanea",
+      "status": "ok",
+      "items_brutos": 10
+    },
+    {
+      "id": "gemini_web",
+      "status": "ok",
+      "items_brutos": 0
+    },
+    {
+      "id": "grok_x",
+      "status": "ok",
+      "items_brutos": 5
+    }
+  ],
+  "stats": {
+    "items_brutos_total": 568,
+    "items_pos_dedup": 541,
+    "items_classificados": 541,
+    "items_no_relatorio": 3,
+    "buckets": {
+      "lista_semanal": 32,
+      "noise": 505,
+      "meus_artistas": 3,
+      "destaque_editorial": 1
+    },
+    "mbid_resolvidos": "0/3",
+    "article_text_hits": "41/41",
+    "duracao_segundos": 582
+  },
+  "pulso_da_semana": [
+    {
+      "titulo_tema": "Lost Demos: o disco que vazou pela bolsinha",
+      "prosa": "Fãs em Berlim acharam um pen drive escondido nas bolsinhas Yondr, e o disco de rascunhos de Phoebe Bridgers já correu a internet antes de sair oficialmente. Segundo a Pitchfork, são 47 faixas e 57 minutos de takes alternativos e obras em progresso. Lost Demos é melancolia sem verniz, de quem sempre deixou o processo à mostra. Ouça como quem invade a gaveta de alguém.",
+      "is_destaque_principal": true,
+      "cards_referenciados": [
+        "card_001"
+      ],
+      "id": "pulso_001"
+    },
+    {
+      "titulo_tema": "Dopamine Chamber: o reencontro com Ford",
+      "prosa": "O BrooklynVegan anuncia Dopamine Chamber, quinto álbum do Fontaines D.C., para 16 de outubro pela XL. A resenha de Bill, no dia de Romance, já o chamava de melhor álbum da banda até então; depois, o site o pôs em 6º entre os melhores de 2024. O reencontro com James Ford, que também assinou Romance, dá boas razões para esperar.",
+      "is_destaque_principal": false,
+      "cards_referenciados": [
+        "card_003"
+      ],
+      "id": "pulso_002"
+    },
+    {
+      "titulo_tema": "Brinde de revista, com um detalhe",
+      "prosa": "A The Wire distribuiu de graça o volume 72 da série Wire Tapper, apresentado como o CD mais recente da coleção, a quem leu a edição 513, de novembro. Só que a mesma chamada aparece ligada à edição 510, de agosto, o que deixa a história de distribuição meio torta. Vale checar antes de correr atrás: disco de brinde costuma ser curiosidade, não acontecimento.",
+      "is_destaque_principal": false,
+      "cards_referenciados": [
+        "card_002"
+      ],
+      "id": "pulso_003"
+    }
+  ],
+  "sequencia_sabado": null,
+  "cards": [
+    {
+      "id": "card_001",
+      "artista": "Phoebe Bridgers",
+      "titulo": "Lost Demos",
+      "tipo": "album",
+      "subtipo": null,
+      "data_lancamento": null,
+      "label": null,
+      "duracao_min": null,
+      "bucket": "meus_artistas",
+      "afinidade_score": 3.0,
+      "razao_curta_classify": "Notícia da Stereogum sobre a disponibilização do álbum Lost Demos em streaming, sem selo nomeado, nota numérica nem cobertura de múltiplas fontes no texto.",
+      "tags_estilo": [
+        "demos e outtakes",
+        "álbum de sobras / companion",
+        "indie folk melancólico",
+        "Dead Oceans",
+        "processo criativo em aberto"
+      ],
+      "is_estreia": false,
+      "selos_editoriais": [],
+      "resumo_critica": "Lost Demos chegou de forma inusitada: segundo a Pitchfork, fãs em Berlim encontraram um pen drive escondido nas bolsinhas Yondr, onde o público guarda o celular, logo após o show, e o material se espalhou pela internet antes de sair oficialmente também em Copenhague e Estocolmo. São 47 faixas e 57 minutos de rascunhos, takes alternativos e obras em progresso que, juntos, se transformaram em Lost Weekend. O Stereogum descreve o conjunto como uma « generosa porção de sobras, arranjos alternativos e sementes de ideias que mais tarde floresceriam por completo », e diz que a redação gostou bastante de Lost Weekend, o que torna o material extra um convite natural para quem já o ouviu. O Stereogum também destaca participações de colaboradores, citando Alex G entre as presenças nos demos. Para a Stereogum, o projeto funciona como um « raio-X das entranhas » do álbum, enquanto a Pitchfork enfatiza a origem do conteúdo, que reúne 47 rascunhos e obras em progresso que se tornaram o disco. O lançamento acontece dentro de um ciclo ainda ativo, já que Bridgers segue na estrada com Lost Weekend até 2027 e ampliou a Lost Tour para mais arenas norte-americanas.",
+      "citacao_destacada": {
+        "texto": "Essa visão de raio-X das entranhas do álbum parece adequada.",
+        "fonte": "Stereogum",
+        "nota": null
+      },
+      "na_discografia": "Lost Demos é o complemento direto de Lost Weekend, o álbum deste ano, e só existe por causa dele: a Pitchfork o apresenta como o conjunto de rascunhos e takes que se transformaram no disco. O Stereogum observa que o visual de esqueleto pertence a um ciclo de álbum diferente, o que situa Lost Weekend numa fase própria da carreira de Bridgers. Mais do que uma virada, o projeto funciona como arquivo de bastidores de um trabalho recente, enquanto a turnê segue até 2027.",
+      "letra_fala_sobre": "",
+      "verso_destacado": null,
+      "mudanca_musical": "",
+      "parecido_com": [
+        "Lost Weekend — o álbum acabado ao qual estes demos correspondem; ouvir os dois lado a lado mostra o caminho do rascunho à versão final.",
+        "Alex G — colaborador citado pelo Stereogum; quem curte o lado lo-fi e confessional dele encontra aqui um ponto de contato."
+      ],
+      "para_quem_gosta_de": "Para quem ainda não conhece Phoebe Bridgers, a porta de entrada é Lost Weekend, não estes demos. Quem já se atrai pelo lado confessional e melancólico de Bright Eyes, Big Thief ou Sufjan Stevens, e pelo interesse em ver canções ainda em aberto, encontra aqui a face de bastidor desse universo.",
+      "faixas_principais": [],
+      "prestar_atencao": "Trate a coleção como um arquivo, não como um álbum sequencial: os 47 títulos já revelam o método, com variações de uma mesma ideia dispostas lado a lado. Um bom roteiro é ouvir as três versões de 'Still Standing' (faixas 27 a 29) em sequência, para perceber como um acorde alternativo e um outro final mudam a canção, e depois 'Kill Me' com sua versão de cordas (faixas 10 e 11). As faixas 'Lost Weekend', 'Lost Weekend Again?' e 'Lost Weekend Relapse' (20, 45 e 46) funcionam como fio condutor entre o disco e seus rascunhos, e ouvir primeiro o álbum torna o contraste mais legível. Fones ajudam a notar os detalhes de gravação caseira que se perdem em alto-falante.",
+      "dados_curiosos": "Os demos chegaram primeiro aos fãs de forma clandestina: durante o show em Berlim, um pen drive foi colocado nas bolsinhas Yondr, onde o público guarda o celular, com o material completo de 57 minutos. A mesma ação se repetiu em Copenhague e Estocolmo antes do lançamento oficial, que a Pitchfork descreve como disponível em todas as plataformas de streaming e também como álbum digital de US$ 10 no Bandcamp. O Stereogum informa que o disco sai pela Dead Oceans. A tracklist traz a colaboração explícita no título de 'Never Going Back With Christian and Maya' (faixa 32), e os shows de arena da turnê Lost Tour têm como apoio Christian Lee Hutson e Grouper.",
+      "o_que_nao_esperar": "Não é um álbum de canções finalizadas: são 47 faixas com rascunhos, takes alternativos, ideias de arranjo e fragmentos, e vários títulos carregam a palavra 'Idea', 'Outro' ou 'Melody'. Quem espera um disco com a sequência e a coesão de uma obra fechada pode se sentir perdido, já que boa parte do material são sementes do que virou Lost Weekend.",
+      "vale_pra_voce": "Para quem acompanha Phoebe, é o complemento natural de Lost Weekend e uma forma de entrar no processo de composição, o que casa com o seu interesse por autoria forte e por canções que parecem humanas mesmo em estado bruto. O encaixe é forte no núcleo do indie melancólico-literário, mas parcial na dimensão de textura: são rascunhos e takes alternativos, não a produção finalizada que você buscaria em dream pop ou art rock. Vale ouvir depois de Lost Weekend, não antes.",
+      "historico_cobertura": "1ª aparição",
+      "fontes_cobertura": [
+        {
+          "id": "stereogum",
+          "url": "https://stereogum.com/2542109/phoebe-bridgers-lost-demos-are-now-on-streaming/news/",
+          "tipo": "review",
+          "nota": null
+        },
+        {
+          "id": "pitchfork_news",
+          "url": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
+          "tipo": "review",
+          "nota": null
+        }
+      ],
+      "links": {
+        "spotify": null,
+        "bandcamp": null,
+        "apple_music": "https://music.apple.com/us/album/lost-demos/6847209001?uo=4",
+        "apple_music_tipo": "album",
+        "youtube": null
+      },
+      "cover_image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/20/12/dd201210-c300-040b-3612-ebd1d42250b1/70953.jpg/600x600bb.jpg",
+      "_cache_fallback": false
+    },
+    {
+      "id": "card_002",
+      "artista": "",
+      "titulo": "The Wire Tapper 72",
+      "tipo": "album",
+      "subtipo": null,
+      "data_lancamento": null,
+      "label": null,
+      "duracao_min": null,
+      "bucket": "destaque_editorial",
+      "afinidade_score": 7.5,
+      "razao_curta_classify": "Compilação CD gratuita da série 'Wire Tapper' da The Wire, selo nomeado da fonte editorial, distribuída com a edição 513.",
+      "tags_estilo": [
+        "coletânea de revista",
+        "The Wire Tapper (série)",
+        "CD distribuído com revista"
+      ],
+      "is_estreia": false,
+      "selos_editoriais": [
+        {
+          "fonte": "The Wire",
+          "tipo": "The Wire Tapper",
+          "nota": null,
+          "url": null
+        }
+      ],
+      "resumo_critica": "A The Wire apresenta o volume 72 da série Wire Tapper como o CD mais recente da coleção, distribuído gratuitamente a todos os leitores da edição 513 (novembro de 2026). A mesma chamada aparece associada à edição 510 (agosto de 2026), o que liga o disco a mais de um número da revista.",
+      "citacao_destacada": null,
+      "na_discografia": "Volume 72 da série The Wire Tapper, que a própria revista descreve como o CD mais recente da coleção.",
+      "letra_fala_sobre": "",
+      "verso_destacado": null,
+      "mudanca_musical": "",
+      "parecido_com": [],
+      "para_quem_gosta_de": "",
+      "faixas_principais": [],
+      "prestar_atencao": "",
+      "dados_curiosos": "O CD acompanha a revista The Wire como brinde: foi distribuído gratuitamente junto com a edição 513 (novembro de 2026), e a mesma descrição aparece vinculada à edição 510 (agosto de 2026). O título The Wire Tapper 72 indica a numeração da série, cujo formato é o de CD incluído na publicação, sem venda separada.",
+      "o_que_nao_esperar": "",
+      "vale_pra_voce": "O sinal aqui é curatorial: o disco leva o selo de uma das publicações de referência em música experimental e de vanguarda, e isso justifica atenção do leitor crítico. O artista, a label e o conteúdo musical não aparecem no material, então o encaixe com o seu perfil de gosto não pode ser avaliado com segurança.",
+      "historico_cobertura": "1ª aparição",
+      "fontes_cobertura": [
+        {
+          "id": "the_wire",
+          "url": "https://www.thewire.co.uk/audio/the-wire-tapper/the-wire-tapper-72",
+          "tipo": "review",
+          "nota": null
+        },
+        {
+          "id": "the_wire",
+          "url": "https://www.thewire.co.uk/audio/the-wire-tapper/the-wire-tapper-71",
+          "tipo": "review",
+          "nota": null
+        }
+      ],
+      "links": {
+        "spotify": null,
+        "bandcamp": null,
+        "apple_music": null,
+        "apple_music_tipo": null,
+        "youtube": null
+      },
+      "cover_image_url": null,
+      "_cache_fallback": false
+    },
+    {
+      "id": "card_003",
+      "artista": "Fontaines D.C.",
+      "titulo": "Dopamine Chamber",
+      "tipo": "album",
+      "subtipo": null,
+      "data_lancamento": "2026-10-16",
+      "label": null,
+      "duracao_min": null,
+      "bucket": "meus_artistas",
+      "afinidade_score": 4.0,
+      "razao_curta_classify": "Anúncio de álbum com single compartilhado, mas o texto traz só a cobertura da própria BrooklynVegan, sem selo, nota ou segunda fonte editorial visível.",
+      "tags_estilo": [
+        "post-punk eletrônico",
+        "art rock com sintetizadores",
+        "pop italiano dos anos 1960 como referência",
+        "post-punk dublinense",
+        "leftfield com bateria marcial"
+      ],
+      "is_estreia": false,
+      "selos_editoriais": [],
+      "resumo_critica": "O BrooklynVegan anuncia o quinto álbum do Fontaines D.C., Dopamine Chamber, previsto para 16 de outubro pela XL Recordings, e o lê a partir do peso de Romance: a resenha de Bill no dia do lançamento do predecessor o chamou de melhor álbum da banda até então, e o site depois o colocou em 6º lugar entre os melhores de 2024. O reencontro com o produtor James Ford, que também assinou Romance, é apresentado como continuidade de um método que já funcionou. Sobre o material anunciado, a cobertura destaca uma mudança de instrumentação: sintetizadores, samples, triggers, bateria marcial e cordas inspiradas no pop italiano dos anos 1960, com várias faixas que não têm guitarra. O guitarrista Conor Curley resume a ambição com uma frase que o site aproveita: 'eu estava tentando achar coisas que apontassem para o futuro'. O eixo emocional vem de Grian Chatten, que descreve o disco como uma 'câmara de dopamina', na qual o ouvinte entra e recebe peças de música pensadas para alterar mente e humor. Ele também situa o álbum em relação a Romance: se o anterior era cerca de 60% humano e 40% corrompido pela automação, este seria mais próximo de 60% corrompido, com a esperança deliberadamente deixada de fora.",
+      "citacao_destacada": {
+        "texto": "Achei que seria mais poderoso deixar a esperança de fora e refletir a feiura com honestidade. Este disco precisava soar mais como um alerta catastrófico.",
+        "fonte": "BrooklynVegan (Grian Chatten)",
+        "nota": null
+      },
+      "na_discografia": "Dopamine Chamber é o quinto álbum do Fontaines D.C. e segue diretamente Romance (2024), também produzido por James Ford e indicado ao Grammy; o BrooklynVegan considera Romance o melhor álbum da banda até então e o colocou em 6º lugar entre os melhores de 2024. Antes disso, o grupo lançou o álbum Skinty Fia, de onde vem 'Roman Holiday', faixa que ganhou uma execução ao vivo com Kurt Vile em La Route du Rock. O single 'It's Amazing To Be Young' saiu avulso em 2025 e depois entrou como uma das poucas faixas bônus da edição deluxe de Romance, o que mostra a banda ligando um disco ao outro. A pergunta sobre lugar que atravessa a trajetória, de Dublin à fuga para outros lugares, ganha aqui um desdobramento: o disco quer saber para onde se foge quando o romance já não está em nenhum lugar.",
+      "letra_fala_sobre": "Segundo as fontes, o tema central é fuga e hedonismo. 'Marianne', o single, foi parcialmente inspirada na série Ripley (2024) e trata de escapismo e excesso. Conor Deegan define o eixo do disco como uma questão de lugar que se transforma: 'Nossos álbuns sempre questionaram um senso de lugar. Primeiro Dublin, depois estar longe de Dublin, e então tentar encontrar o romance em outro lugar. Neste disco, a pergunta virou: para onde você foge?'. Grian fala de uma obra que reflete a feiura sem consolo, e usa a imagem da máscara que aos poucos passa a usar o rosto, metáfora para a corrupção pela automação e pela perda de sentimento. Ele buscou inspiração lírica em Veneza, Viena e Sicília.",
+      "verso_destacado": null,
+      "mudanca_musical": "O disco traz sintetizadores, samples e triggers para o centro do arranjo, junto com bateria marcial e cordas inspiradas no pop italiano dos anos 1960, e várias músicas não têm guitarra. Para o BrooklynVegan, a banda buscava algo que 'apontasse para o futuro', nas palavras de Curley. A continuidade fica na produção de James Ford, que retorna depois de Romance, o que sugere que a troca de paleta acontece dentro de uma mesma lógica de gravação. A mudança também é conceitual: enquanto Romance seria 'cerca de 60% humano', o novo trabalho é descrito como mais corrompido pela automação, com um tom de alerta em vez de esperança.",
+      "parecido_com": [
+        "Romance (2024) — o predecessor direto, com o mesmo produtor James Ford; a referência mais segura para entender a direção do disco.",
+        "Radiohead da era Kid A — sintetizadores e bateria mecânica no centro, com a desconfiança da tecnologia como tema, sem abrir mão da melancolia.",
+        "Floating Points e Sampha — eletrônica leftfield de texturas sintetizadas, lado que o disco passa a privilegiar em relação ao rock de guitarra."
+      ],
+      "para_quem_gosta_de": "Se você curte a melancolia urbana e a escrita de Arctic Monkeys ou Phoebe Bridgers, mas também a eletrônica leftfield de Floating Points e Sampha ou a estranheza controlada do Radiohead, este disco fica no meio: ainda tem letra forte e tom de crônica, mas com a guitarra saindo de cena e os sintetizadores assumindo o quadro. Quem chega pela série de Romance encontra um irmão mais sombrio e menos esperançoso.",
+      "faixas_principais": [
+        "Marianne",
+        "Flags"
+      ],
+      "prestar_atencao": "Comece por 'Marianne', o single que apresenta o disco e trata de escapismo e hedonismo, e depois vá para 'Flags', com Damon Albarn e Kae Tempest, uma colaboração que traz vozes de outro território para dentro do álbum. Ouça o disco como sequência, como Grian sugere ao descrevê-lo como uma câmara em que você entra; as faixas sem guitarra funcionam melhor quando sintetizadores, samples e bateria marcial são percebidos como uma única paisagem. Preste atenção também às cordas de influência italiana, que podem passar despercebidas numa primeira escuta distraída.",
+      "dados_curiosos": "O disco foi feito entre Londres, o interior da Inglaterra e Palermo, onde Grian gravou os vocais numa cabine improvisada de colchões e almofadas. Ele também viajou para Veneza, Viena e Sicília atrás de inspiração lírica. Sai pela XL Recordings em LP, LP deluxe, CD, cassete e digital. Em La Route du Rock, na França, a banda trouxe Kurt Vile para tocar 'Roman Holiday', e Grian já tinha citado Vile como inspiração para a música numa entrevista de 2022 à Rolling Stone UK. Neste ano, a banda também gravou 'Black Boys on Mopeds', cover de Sinéad O'Connor para a compilação beneficente HELP(2), da War Child.",
+      "o_que_nao_esperar": "A armadilha é a expectativa de guitarra: várias faixas não têm guitarra alguma, e o disco troca a textura que definiu a banda por sintetizadores, samples e bateria marcial. Também não espere alívio: Grian deixou a esperança de fora de propósito, e o tom é de alerta sombrio, não de catarse. Quem procura o pós-punk de guitarra direta deve ajustar o ouvido antes de entrar.",
+      "vale_pra_voce": "Fontaines D.C. já está no seu ecossistema de UK indie e post-punk, e o disco aposta na eletrônica leftfield e numa letra sobre deslocamento e escapismo, eixos que você costuma valorizar. A expectativa é de evolução coerente: depois de Romance, a virada para sintetizadores e a visão mais sombria é o que vale a escuta. O encaixe é parcial, porque se a sua paixão é o post-punk de guitarra, a metade sem guitarra pede outra disposição.",
+      "historico_cobertura": "9ª semana consecutiva no radar",
+      "fontes_cobertura": [
+        {
+          "id": "brooklyn_vegan",
+          "url": "https://www.brooklynvegan.com/fontaines-d-c-announce-new-album-dopamine-chamber-share-marianne-sang-with-kurt-vile/",
+          "tipo": "review",
+          "nota": null
+        }
+      ],
+      "links": {
+        "spotify": null,
+        "bandcamp": null,
+        "apple_music": "https://music.apple.com/us/album/marianne/6792085051?i=6792085056&uo=4",
+        "apple_music_tipo": "single",
+        "youtube": null
+      },
+      "cover_image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/10/8c/24108c9c-845b-40f3-6175-9effb95e1d5c/191404167373.png/600x600bb.jpg",
+      "_cache_fallback": false
+    }
+  ],
+  "listas_da_semana": [
+    {
+      "id": "lista_001",
+      "fonte_id": "stereogum",
+      "titulo": "The 5 Best Songs Of The Week",
+      "url": "https://stereogum.com/2552800/the-5-best-songs-of-the-week-656/lists/the-5-best-songs-of-the-week/",
+      "resumo": "A Stereogum apresenta as cinco melhores músicas novas da semana, escolhidas pela equipe da redação. Os destaques vão de uma releitura em tom hipnótico de \"Mistletoe\", de Justin Bieber, a um rap de grande escala de Stove God Cooks, com Pusha T e Swizz Beatz, que a crítica considera \"o tipo de rap criminal com impacto de soco que não ouvimos mais\".",
+      "itens": [
+        {
+          "texto": "Sophia Stel — Mistletoe",
+          "artista": "Sophia Stel",
+          "obra": "Mistletoe",
+          "apple_music": "https://music.apple.com/us/album/mistletoe/6841284922?i=6841284924&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Hot Joy — Mean Again",
+          "artista": "Hot Joy",
+          "obra": "Mean Again",
+          "apple_music": "https://music.apple.com/us/album/mean-again/6833527322?i=6833527542&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Stove God Cooks — Stained Ceilings (Part 2)",
+          "artista": "Stove God Cooks",
+          "obra": "Stained Ceilings (Part 2)",
+          "apple_music": "https://music.apple.com/us/album/stained-ceilings-part-2/6847342152?i=6847342574&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Vivians — C'mon Believe",
+          "artista": "Vivians",
+          "obra": "C'mon Believe",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Awning — Play Dumb",
+          "artista": "Awning",
+          "obra": "Play Dumb",
+          "apple_music": "https://music.apple.com/us/album/play-dumb/6805512184?i=6805512421&uo=4",
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_002",
+      "fonte_id": "stereogum",
+      "titulo": "The 10 Best Experimental Albums Of 2026",
+      "url": "https://stereogum.com/2541078/the-10-best-experimental-albums-of-2026/lists/year-in-review/2026-in-review/",
+      "resumo": "A fonte apresenta suas escolhas pessoais dos melhores álbuns experimentais de 2026, cobrindo de eletrônica de nanopartículas e noise a neo-kankyo e free jazz. O texto destaca a ideia de que os discos desafiam categorias, como o de Florian Hecker, descrito como \"too lush to be 'glitch', too refined to be 'noise'\".",
+      "itens": [
+        {
+          "texto": "Wolf Eyes",
+          "artista": "Wolf Eyes",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Okkyung Lee e Explore Ensemble",
+          "artista": "Okkyung Lee e Explore Ensemble",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Bill Orcutt — Music In Continuous Motion",
+          "artista": "Bill Orcutt",
+          "obra": "Music In Continuous Motion",
+          "apple_music": "https://music.apple.com/us/album/music-in-continuous-motion/1867572561?uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Alfa",
+          "artista": "Alfa",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Visible Cloaks",
+          "artista": "Visible Cloaks",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Dafne Vicente-Sandoval e Charles Curtis",
+          "artista": "Dafne Vicente-Sandoval e Charles Curtis",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Seymour Wright",
+          "artista": "Seymour Wright",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "KMRU — Kin",
+          "artista": "KMRU",
+          "obra": "Kin",
+          "apple_music": "https://music.apple.com/us/album/kin/1867766406?uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Guttersnipe",
+          "artista": "Guttersnipe",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Florian Hecker — Natural Selection",
+          "artista": "Florian Hecker",
+          "obra": "Natural Selection",
+          "apple_music": "https://music.apple.com/us/album/natural-selection/1854910808?uo=4",
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_003",
+      "fonte_id": "quietus",
+      "titulo": "Hyperspecific: The Best Electronic Music of 2026",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/hyperspecific-the-best-electronic-music-of-2026/",
+      "resumo": "A lista anual da Hyperspecific trata 2026 como um ano em que a música eletrônica pareceu \"apenas mais uma engrenagem da máquina\", sem a força transformadora de outros tempos, e critica a atenção desproporcional a ícones estabelecidos em detrimento de artistas jovens. O critério declarado combina impacto cultural, novidade estética e afinidade pessoal, e o texto destaca o álbum Dja Dja, de Marina Herlop, como experiência marcante. O texto está truncado, por isso só o item de Dja Dja pôde ser identificado com segurança.",
+      "itens": [
+        {
+          "texto": "Marina Herlop — Dja Dja",
+          "artista": "Marina Herlop",
+          "obra": "Dja Dja",
+          "apple_music": "https://music.apple.com/us/album/dja-dja/6793133608?uo=4",
+          "card_r": "2026-10-31",
+          "card_id": "card_015"
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_004",
+      "fonte_id": "quietus",
+      "titulo": "Inner Ear: The Best Central and Eastern European Music of 2026",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
+      "resumo": "Retrospectiva anual da Quietus sobre a música da Europa Central e Oriental em 2026, escrita a partir das viagens do autor a showcases e festivais, onde destaca a sensação de comunidade entre cenas e críticos da região. Segundo o texto, \"alguns reinterpretam o folclore, outros exploram territórios sonoros não convencionais\", e a lista reúne 20 álbuns \"que valem o seu tempo\".",
+      "itens": [
+        {
+          "texto": "Juli Deák — Brisk",
+          "artista": "Juli Deák",
+          "obra": "Brisk",
+          "apple_music": "https://music.apple.com/us/album/brisk/1874346807?i=1874346810&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Adela Mede e Štefan Szabó",
+          "artista": "Adela Mede e Štefan Szabó",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Gordan",
+          "artista": "Gordan",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Emer e Ugnė Uma",
+          "artista": "Emer e Ugnė Uma",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Jan Emil Młynarski, Piotr Zabrodzki e Joanna Sztucka",
+          "artista": "Jan Emil Młynarski, Piotr Zabrodzki e Joanna Sztucka",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Matúš Kobolka — Schwarzkopf",
+          "artista": "Matúš Kobolka",
+          "obra": "Schwarzkopf",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Matkovia (Martin Burlas)",
+          "artista": "Matkovia (Martin Burlas)",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_005",
+      "fonte_id": "quietus",
+      "titulo": "New Weird Britain: 2026 in Review",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/new-weird-britain-best-albums-2026-review/",
+      "resumo": "Noel Gardner faz um balanço anual da cena New Weird Britain de 2026, às vésperas do décimo aniversário da coluna, e ironiza a estação de rádio GB Music Radio, ligada à rede de radiodifusão de extrema direita GB Media, por usar um critério quase idêntico ao da coluna. O critério é a presença de artistas britânicos ou norte-irlandeses, com destaque para o experimentalismo, o dub techno e a música de dança, incluindo o projeto de crianças de Rotherham Dźivo Droma, descrito como \"uma barricada alegre e extremamente veloz contra um mundo muitas vezes odioso\".",
+      "itens": [
+        {
+          "texto": "Sam Spencer — Ears The Size Of Telescopes",
+          "artista": "Sam Spencer",
+          "obra": "Ears The Size Of Telescopes",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Padgett",
+          "artista": "Padgett",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Ibrahim Alfa Jnr — Infinite Black Inside",
+          "artista": "Ibrahim Alfa Jnr",
+          "obra": "Infinite Black Inside",
+          "apple_music": "https://music.apple.com/us/album/black/1884381336?i=1884381469&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "TSVI — Dance Tripping",
+          "artista": "TSVI",
+          "obra": "Dance Tripping",
+          "apple_music": "https://music.apple.com/us/album/dance-tripping/1882330614?i=1882330619&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Pigmnt — Ginseng",
+          "artista": "Pigmnt",
+          "obra": "Ginseng",
+          "apple_music": "https://music.apple.com/us/album/ginseng/1895827874?i=6764546507&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "96 Bars — Born On Your Own",
+          "artista": "96 Bars",
+          "obra": "Born On Your Own",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Remy Solar — Heavy Terrain",
+          "artista": "Remy Solar",
+          "obra": "Heavy Terrain",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Galaxians",
+          "artista": "Galaxians",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Thomas",
+          "artista": "Thomas",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Electronic Music Club — Dźivo Droma",
+          "artista": "Electronic Music Club",
+          "obra": "Dźivo Droma",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Eva Leblanc — Cacti",
+          "artista": "Eva Leblanc",
+          "obra": "Cacti",
+          "apple_music": "https://music.apple.com/us/album/cacti-i-have-a-self-to-reveal/6820916722?uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Intertoto",
+          "artista": "Intertoto",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Mia Windsor — TIAPWIWICSFL",
+          "artista": "Mia Windsor",
+          "obra": "TIAPWIWICSFL",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Nakul Krishnamurthy — Punaravartanam",
+          "artista": "Nakul Krishnamurthy",
+          "obra": "Punaravartanam",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_006",
+      "fonte_id": "quietus",
+      "titulo": "The Quietus Reissues Etc. of the Year 2026",
+      "url": "https://thequietus.com/tq-charts/reissues-etc-of-the-year/the-quietus-reissues-etc-of-the-year-2026-in-association-with-norman-records/",
+      "resumo": "A lista é a versão 'mais estranha' da lista de melhores álbuns do ano da The Quietus e reúne reedições, mixes, covers, gravações ao vivo e registros do underground que não se encaixam nos critérios de álbum de estúdio ou EP lançado nos últimos 12 meses. O texto de Patrick Clarke argumenta que, embora reedições sejam muitas vezes uma jogada comercial, as 100 entradas da lista oferecem uma refutação forte a essa ideia.",
+      "itens": [
+        {
+          "texto": "Smegma — Ever And Anon",
+          "artista": "Smegma",
+          "obra": "Ever And Anon",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "The Body — Master, We Perish",
+          "artista": "The Body",
+          "obra": "Master, We Perish",
+          "apple_music": "https://music.apple.com/us/album/master-we-perish-expanded/1895681565?uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Instant — Instant",
+          "artista": "Instant",
+          "obra": "Instant",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Marnie Weber — Returning Home",
+          "artista": "Marnie Weber",
+          "obra": "Returning Home",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Daniel Blumberg — The Testament Of Ann Lee",
+          "artista": "Daniel Blumberg",
+          "obra": "The Testament Of Ann Lee",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_007",
+      "fonte_id": "quietus",
+      "titulo": "Rockfort! The Best French Music of 2026",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-french-music-experimental-2026-review/",
+      "resumo": "O artigo de fim de ano da The Quietus liga a efervescência da música francesa de 2026 aos protestos iniciados em setembro, em que rap, chanson e canções revolucionárias se misturaram às manifestações. A seleção de David McKenna destaca a força do occitano, com quatro lançamentos nessa língua, e a mistura de gêneros, citada como \"impura e inventiva\" no caso de Ernest Bergez.",
+      "itens": [
+        {
+          "texto": "Ernest Bergez",
+          "artista": "Ernest Bergez",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Simo Cell e Miniawy",
+          "artista": "Simo Cell e Miniawy",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Joussein",
+          "artista": "Joussein",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_008",
+      "fonte_id": "quietus",
+      "titulo": "Straight Hedge! The Best Punk and HC of 2026",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-punk-hardcore-music-2026-review/",
+      "resumo": "Noel Gardner apresenta um balanço anual do punk e do hardcore de 2026, ressaltando que o gênero não é uma monocultura e que sua visão é apenas uma entre muitas possíveis. A lista privilegia novos nomes e lançamentos em fitas, 7\" e álbuns independentes, e inclui uma seção de \"lançamentos que escaparam\" com discos que o autor só ouviu tarde ou que passaram despercebidos.",
+      "itens": [
+        {
+          "texto": "Skumhammer",
+          "artista": "Skumhammer",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Gyyuck",
+          "artista": "Gyyuck",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Crazy Clue",
+          "artista": "Crazy Clue",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Public Acid — Pay No More",
+          "artista": "Public Acid",
+          "obra": "Pay No More",
+          "apple_music": "https://music.apple.com/us/album/pay-no-more/6828401967?i=6828401973&uo=4",
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Skintern",
+          "artista": "Skintern",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Yambag — The Psycho",
+          "artista": "Yambag",
+          "obra": "The Psycho",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Totalitär",
+          "artista": "Totalitär",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Gunner — Reality Soldier",
+          "artista": "Gunner",
+          "obra": "Reality Soldier",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Faucheuse — Comme Un Poignard",
+          "artista": "Faucheuse",
+          "obra": "Comme Un Poignard",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Early Grave — Violent Winter",
+          "artista": "Early Grave",
+          "obra": "Violent Winter",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Eddy Current Suppression Ring — In Light Of Recent Events",
+          "artista": "Eddy Current Suppression Ring",
+          "obra": "In Light Of Recent Events",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Noxeema",
+          "artista": "Noxeema",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Science Man",
+          "artista": "Science Man",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Secrecy — Winter In A&E",
+          "artista": "Secrecy",
+          "obra": "Winter In A&E",
+          "apple_music": null,
+          "card_r": "2026-10-03",
+          "card_id": "card_005"
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_009",
+      "fonte_id": "quietus",
+      "titulo": "Spool's Out: The Best Cassettes of 2026",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/cassette-tape-best-of-2026-roxanne-harris-bara-isa/",
+      "resumo": "A coluna Spool's Out, do The Quietus, reúne as melhores fitas cassete de 2026 e valoriza a materialidade do formato, cujas distorções e imperfeições tornam a música 'contingente' e oferecem algo ancorado num momento incerto. O autor também defende que as cenas DIY e os autodidatas sem apoio institucional sigam tendo espaço, ainda que a lista não seja ranqueada e apresente apenas alguns dos dez discos citados.",
+      "itens": [
+        {
+          "texto": "Grimório de Abril — Hypnerotomachia Poliphili",
+          "artista": "Grimório de Abril",
+          "obra": "Hypnerotomachia Poliphili",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Shen Ao — Cyberspace / Bug Party",
+          "artista": "Shen Ao",
+          "obra": "Cyberspace / Bug Party",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Bara & Isa",
+          "artista": "Bara & Isa",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Dressing — Spéis",
+          "artista": "Dressing",
+          "obra": "Spéis",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_010",
+      "fonte_id": "quietus",
+      "titulo": "Columnus Metallicus: The Best Heavy Metal of 2026",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-heavy-metal-albums-2026-review/",
+      "resumo": "A Quietus define 2026 como um ótimo ano para o metal, destacando o ressurgimento do sludge, do noise rock e do black metal sinfônico, além da influência duradoura de gerações anteriores, como Venom. A lista reúne discos que o crítico considera os melhores do ano, e o texto foi lido como um panorama anual do gênero.",
+      "itens": [
+        {
+          "texto": "Cowardice (com Cementation Anxiety)",
+          "artista": "Cowardice (com Cementation Anxiety)",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Dream Unending",
+          "artista": "Dream Unending",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Sunn O))) — Sunn O)))",
+          "artista": "Sunn O)))",
+          "obra": "Sunn O)))",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "The Ruins of Beverast — Tempelschaf",
+          "artista": "The Ruins of Beverast",
+          "obra": "Tempelschaf",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Trio de black metal de Washington (não nomeado) — In The Land Of Pre-Human Kings",
+          "artista": "Trio de black metal de Washington (não nomeado)",
+          "obra": "In The Land Of Pre-Human Kings",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Quarteto de death metal de Leeds (não nomeado) — Overspace & Supertime",
+          "artista": "Quarteto de death metal de Leeds (não nomeado)",
+          "obra": "Overspace & Supertime",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Darkthrone — Prehistoric Metal",
+          "artista": "Darkthrone",
+          "obra": "Prehistoric Metal",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Trio de sludge de Londres (não nomeado; membros de Ghold e Black Shape)",
+          "artista": "Trio de sludge de Londres (não nomeado; membros de Ghold e Black Shape)",
+          "obra": "",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_011",
+      "fonte_id": "quietus",
+      "titulo": "The Quietus Albums of the Year 2026",
+      "url": "https://thequietus.com/tq-charts/albums-of-the-year/best-music-2026-2/",
+      "resumo": "A lista anual do The Quietus é apresentada num contexto de ameaça existencial causada por e-mails escritos por IA, bots que raspam o arquivo e conteúdo reaproveitado sem autorização, o que leva a publicação a defender a escrita humana. Segundo o editorial, o destaque do ano são artistas que usam a música de forma \"tátil e feita à mão\", e o álbum número 1 provavelmente nem foi lançado por uma gravadora.",
+      "itens": [
+        {
+          "texto": "The Shits — Diet Of Worms",
+          "artista": "The Shits",
+          "obra": "Diet Of Worms",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "The Odyssey Cult — The Odyssey Cult – Vol. 3",
+          "artista": "The Odyssey Cult",
+          "obra": "The Odyssey Cult – Vol. 3",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Klara Lewis — Opening",
+          "artista": "Klara Lewis",
+          "obra": "Opening",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Sly & The Family Drone — With Love",
+          "artista": "Sly & The Family Drone",
+          "obra": "With Love",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Love Is Not Enough — Love Is Not Enough",
+          "artista": "Love Is Not Enough",
+          "obra": "Love Is Not Enough",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Love Is Not Enough — Distract And Divide",
+          "artista": "Love Is Not Enough",
+          "obra": "Distract And Divide",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Love Is Not Enough — Force Meets Presence",
+          "artista": "Love Is Not Enough",
+          "obra": "Force Meets Presence",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Love Is Not Enough — To Feel Something",
+          "artista": "Love Is Not Enough",
+          "obra": "To Feel Something",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_012",
+      "fonte_id": "the_wire",
+      "titulo": "The Wire's Releases of the Year 2026",
+      "url": "https://www.thewire.co.uk/audio/tracks/the-wire-s-releases-of-the-year-2026-playlist",
+      "resumo": "A The Wire apresenta seu Top 50 Releases of the Year de 2026, votado pela equipe e por colaboradores da revista, com trechos selecionados para audição. A fonte indica que os álbuns são detalhados na edição 515/516 e observa que, por restrições de licenciamento, algumas faixas do Top 50 não podem ser transmitidas.",
+      "itens": [
+        {
+          "texto": "Wendy Eisenberg — Wendy Eisenberg",
+          "artista": "Wendy Eisenberg",
+          "obra": "Wendy Eisenberg",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Boards Of Canada — Inferno",
+          "artista": "Boards Of Canada",
+          "obra": "Inferno",
+          "apple_music": null,
+          "card_r": "2026-10-10",
+          "card_id": "card_036"
+        },
+        {
+          "texto": "Sarah Davachi — The Will Of Tongues",
+          "artista": "Sarah Davachi",
+          "obra": "The Will Of Tongues",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "L'Rain — fata morgana",
+          "artista": "L'Rain",
+          "obra": "fata morgana",
+          "apple_music": null,
+          "card_r": "2026-08-29",
+          "card_id": "card_015"
+        },
+        {
+          "texto": "Lucy Liyou — MR COBRA",
+          "artista": "Lucy Liyou",
+          "obra": "MR COBRA",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Tara Clerkin Trio — Somewhere Good",
+          "artista": "Tara Clerkin Trio",
+          "obra": "Somewhere Good",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "SML — Spontaneous Music Live",
+          "artista": "SML",
+          "obra": "Spontaneous Music Live",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "[Ahmed] — Play Monk",
+          "artista": "[Ahmed]",
+          "obra": "Play Monk",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Tomeka Reid Quartet — dance! skip! hop!",
+          "artista": "Tomeka Reid Quartet",
+          "obra": "dance! skip! hop!",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Jeff Parker IVtet — Happy Today",
+          "artista": "Jeff Parker IVtet",
+          "obra": "Happy Today",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Finn Loxbo — Lummernikt",
+          "artista": "Finn Loxbo",
+          "obra": "Lummernikt",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Angine de Poitrine — Vol II",
+          "artista": "Angine de Poitrine",
+          "obra": "Vol II",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Mamer — All The Joys, All The Pains",
+          "artista": "Mamer",
+          "obra": "All The Joys, All The Pains",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Dewa Alit & Gamelan Salukat — Baur Bentur",
+          "artista": "Dewa Alit & Gamelan Salukat",
+          "obra": "Baur Bentur",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Horse Lords — Demand To Be Taken To Heaven Alive!",
+          "artista": "Horse Lords",
+          "obra": "Demand To Be Taken To Heaven Alive!",
+          "apple_music": null,
+          "card_r": "2026-07-18",
+          "card_id": "card_020"
+        },
+        {
+          "texto": "Phillip Golub — Partisan Ship",
+          "artista": "Phillip Golub",
+          "obra": "Partisan Ship",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Guttersnipe — Extinction Burst!",
+          "artista": "Guttersnipe",
+          "obra": "Extinction Burst!",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Marina Herlop — Dja Dja",
+          "artista": "Marina Herlop",
+          "obra": "Dja Dja",
+          "apple_music": null,
+          "card_r": "2026-10-31",
+          "card_id": "card_015"
+        },
+        {
+          "texto": "Aldous Harding — Train On The Island",
+          "artista": "Aldous Harding",
+          "obra": "Train On The Island",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Shy One — Mali",
+          "artista": "Shy One",
+          "obra": "Mali",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Fire-Toolz — Lavender Networks",
+          "artista": "Fire-Toolz",
+          "obra": "Lavender Networks",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Klara Lewis — Opening",
+          "artista": "Klara Lewis",
+          "obra": "Opening",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Djrum — DJ Kicks",
+          "artista": "Djrum",
+          "obra": "DJ Kicks",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "PISS — you made me / skin on linen",
+          "artista": "PISS",
+          "obra": "you made me / skin on linen",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Marvin Tate — Controlled Burn",
+          "artista": "Marvin Tate",
+          "obra": "Controlled Burn",
+          "apple_music": null,
+          "card_r": "2026-10-10",
+          "card_id": "card_059"
+        },
+        {
+          "texto": "The Handover — New Old Medicine",
+          "artista": "The Handover",
+          "obra": "New Old Medicine",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Loraine James — Detached From The Rest Of You",
+          "artista": "Loraine James",
+          "obra": "Detached From The Rest Of You",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Oren Ambarchi — Cooked",
+          "artista": "Oren Ambarchi",
+          "obra": "Cooked",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Trio Imagination — Creative Inspirations",
+          "artista": "Trio Imagination",
+          "obra": "Creative Inspirations",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Laurie Anderson & sexmob — Let X=X (Live)",
+          "artista": "Laurie Anderson & sexmob",
+          "obra": "Let X=X (Live)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_013",
+      "fonte_id": "the_wire",
+      "titulo": "2026 Rewind: Contributors' Charts",
+      "url": "https://www.thewire.co.uk/issues/charts/2026-rewind-contributors-charts",
+      "resumo": "A lista reúne os votos individuais de mais de 70 membros da equipe e colaboradores da The Wire para o gráfico de Releases of the Year de 2026, publicado como retrospectiva anual. O texto não traz comentário editorial próprio; o destaque é a transparência, com os votos publicados integralmente.",
+      "itens": [
+        {
+          "texto": "Klein — my own fairytale",
+          "artista": "Klein",
+          "obra": "my own fairytale",
+          "apple_music": null,
+          "card_r": "2026-10-10",
+          "card_id": "card_045"
+        },
+        {
+          "texto": "Dean Blunt — RIPyellowranger",
+          "artista": "Dean Blunt",
+          "obra": "RIPyellowranger",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Static Dress — Injury Episode",
+          "artista": "Static Dress",
+          "obra": "Injury Episode",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Split Chain — motionblur(DELUXE)",
+          "artista": "Split Chain",
+          "obra": "motionblur(DELUXE)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Slikback — ONE",
+          "artista": "Slikback",
+          "obra": "ONE",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "LINTD — Funeral Rites On Planet Saturn",
+          "artista": "LINTD",
+          "obra": "Funeral Rites On Planet Saturn",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Blackhaine — Saints In The Wethouse",
+          "artista": "Blackhaine",
+          "obra": "Saints In The Wethouse",
+          "apple_music": null,
+          "card_r": "2026-11-21",
+          "card_id": "card_009"
+        },
+        {
+          "texto": "I. JORDAN — Give Me Some More",
+          "artista": "I. JORDAN",
+          "obra": "Give Me Some More",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Simo Cell & Abdullah Miniawy — Dying Is The Internet",
+          "artista": "Simo Cell & Abdullah Miniawy",
+          "obra": "Dying Is The Internet",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "GloRilla & Sexyy Red — Jiggly Bow Bow",
+          "artista": "GloRilla & Sexyy Red",
+          "obra": "Jiggly Bow Bow",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Sarah Davachi — The Will Of Tongues",
+          "artista": "Sarah Davachi",
+          "obra": "The Will Of Tongues",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Sarah Hennies & Tristan Kasten Krause — Prisoner's Cinema",
+          "artista": "Sarah Hennies & Tristan Kasten Krause",
+          "obra": "Prisoner's Cinema",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Éliane Radigue — Occam XIII, Occam River XI, Occam V",
+          "artista": "Éliane Radigue",
+          "obra": "Occam XIII, Occam River XI, Occam V",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Tomeka Reid Quartet — dance! skip! hop!",
+          "artista": "Tomeka Reid Quartet",
+          "obra": "dance! skip! hop!",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Leila Bordreuil & Kali Malone — Music For Intersecting Planes",
+          "artista": "Leila Bordreuil & Kali Malone",
+          "obra": "Music For Intersecting Planes",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Aaron Dilloway — No Skill Comedy Mind Reading",
+          "artista": "Aaron Dilloway",
+          "obra": "No Skill Comedy Mind Reading",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Chuck Roth — Texture Songs",
+          "artista": "Chuck Roth",
+          "obra": "Texture Songs",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Joshua Chuquimia Crampton — Anata",
+          "artista": "Joshua Chuquimia Crampton",
+          "obra": "Anata",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Chris Corsano & Tashi Dorji — Live at Ritual Botanica",
+          "artista": "Chris Corsano & Tashi Dorji",
+          "obra": "Live at Ritual Botanica",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Arnold Dreyblatt — Descendants: Music For Four Pipe Organs In One Space",
+          "artista": "Arnold Dreyblatt",
+          "obra": "Descendants: Music For Four Pipe Organs In One Space",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Wendy Eisenberg — Wendy Eisenberg",
+          "artista": "Wendy Eisenberg",
+          "obra": "Wendy Eisenberg",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Ben Vida — Oblivion Seekers",
+          "artista": "Ben Vida",
+          "obra": "Oblivion Seekers",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Florian Hecker — Natural Selection",
+          "artista": "Florian Hecker",
+          "obra": "Natural Selection",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Horse Lords — Demand To Be Taken To Heaven Alive!",
+          "artista": "Horse Lords",
+          "obra": "Demand To Be Taken To Heaven Alive!",
+          "apple_music": null,
+          "card_r": "2026-07-18",
+          "card_id": "card_020"
+        },
+        {
+          "texto": "traumprinz — life (all possible worlds)",
+          "artista": "traumprinz",
+          "obra": "life (all possible worlds)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Tomeka Reid Quartet — dance! skip! hop!",
+          "artista": "Tomeka Reid Quartet",
+          "obra": "dance! skip! hop!",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Picture — Eeeeeeee",
+          "artista": "Picture",
+          "obra": "Eeeeeeee",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Timothy McCormack — The Hand Is An Ear",
+          "artista": "Timothy McCormack",
+          "obra": "The Hand Is An Ear",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Julia Jacklin — The Gem",
+          "artista": "Julia Jacklin",
+          "obra": "The Gem",
+          "apple_music": null,
+          "card_r": "2026-10-03",
+          "card_id": "card_048"
+        },
+        {
+          "texto": "Zel — Still Right Here",
+          "artista": "Zel",
+          "obra": "Still Right Here",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_014",
+      "fonte_id": "gorilla_vs_bear",
+      "titulo": "Songs of 2026",
+      "url": "https://www.gorillavsbear.net/gorilla-vs-bears-songs-of-2026/",
+      "resumo": "A Gorilla vs. Bear apresenta esta lista como complemento à sua lista de álbuns favoritos de 2026, reconhecendo que listas de canções historicamente fazem menos sucesso que as de discos, mas mantendo o tom entusiasmado (\"still pretty sick\"). O critério é o conjunto das canções favoritas do ano, com o top 40 em destaque e uma playlist mais completa disponível.",
+      "itens": [
+        {
+          "texto": "Lancer — Nobody",
+          "artista": "Lancer",
+          "obra": "Nobody",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Lana Del Rey — Crazy For You",
+          "artista": "Lana Del Rey",
+          "obra": "Crazy For You",
+          "apple_music": null,
+          "card_r": "2026-11-28",
+          "card_id": "card_004"
+        },
+        {
+          "texto": "Bullion — Forget Performer",
+          "artista": "Bullion",
+          "obra": "Forget Performer",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Being Dead — Aquarium",
+          "artista": "Being Dead",
+          "obra": "Aquarium",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Andy Boay — Old Heaven",
+          "artista": "Andy Boay",
+          "obra": "Old Heaven",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Rockie Rode — I'm So Wasted",
+          "artista": "Rockie Rode",
+          "obra": "I'm So Wasted",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Catherine Moan — No Magic",
+          "artista": "Catherine Moan",
+          "obra": "No Magic",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Paycheque — Camouflage",
+          "artista": "Paycheque",
+          "obra": "Camouflage",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Molina — Golden Brown Sugar",
+          "artista": "Molina",
+          "obra": "Golden Brown Sugar",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Loukeman — Elktorn",
+          "artista": "Loukeman",
+          "obra": "Elktorn",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Slayyyter — DANCE...",
+          "artista": "Slayyyter",
+          "obra": "DANCE...",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Ms Ray — You're Here",
+          "artista": "Ms Ray",
+          "obra": "You're Here",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Babe Dylan — Ben & I",
+          "artista": "Babe Dylan",
+          "obra": "Ben & I",
+          "apple_music": null,
+          "card_r": "2026-09-19",
+          "card_id": "card_023"
+        },
+        {
+          "texto": "Drake — Janice STFU",
+          "artista": "Drake",
+          "obra": "Janice STFU",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Ela Minus + Nick León — espiral",
+          "artista": "Ela Minus + Nick León",
+          "obra": "espiral",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Jana Horn — All in bet",
+          "artista": "Jana Horn",
+          "obra": "All in bet",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Nashpaints — The Giver",
+          "artista": "Nashpaints",
+          "obra": "The Giver",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Dean Blunt — RIP MY BRO (feat. Elias Rønnenfelt + Vegyn)",
+          "artista": "Dean Blunt",
+          "obra": "RIP MY BRO (feat. Elias Rønnenfelt + Vegyn)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Warpstr — GIRL",
+          "artista": "Warpstr",
+          "obra": "GIRL",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Nirosta Steel — BOSS TRIX (BENNY'S SONG)",
+          "artista": "Nirosta Steel",
+          "obra": "BOSS TRIX (BENNY'S SONG)",
+          "apple_music": null,
+          "card_r": "2026-07-18",
+          "card_id": "card_050"
+        },
+        {
+          "texto": "Sophia Stel — I'll Walk",
+          "artista": "Sophia Stel",
+          "obra": "I'll Walk",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "June McDoom — Dream Dub",
+          "artista": "June McDoom",
+          "obra": "Dream Dub",
+          "apple_music": null,
+          "card_r": "2026-10-31",
+          "card_id": "card_009"
+        },
+        {
+          "texto": "Tinashe — Crash Out",
+          "artista": "Tinashe",
+          "obra": "Crash Out",
+          "apple_music": null,
+          "card_r": "2026-10-03",
+          "card_id": "card_047"
+        },
+        {
+          "texto": "Buzzy Lee — You Should Be Alone",
+          "artista": "Buzzy Lee",
+          "obra": "You Should Be Alone",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Jess Williamson — Tracking the Tropics",
+          "artista": "Jess Williamson",
+          "obra": "Tracking the Tropics",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Avalon Emerson — God Damn (Finito)",
+          "artista": "Avalon Emerson",
+          "obra": "God Damn (Finito)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Yuka Mizuhara — Moon Dust",
+          "artista": "Yuka Mizuhara",
+          "obra": "Moon Dust",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Palmbomen — Poliestireno (feat. Naiara Trivino)",
+          "artista": "Palmbomen",
+          "obra": "Poliestireno (feat. Naiara Trivino)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Jam City — My World (feat. Aidan, Bawo & Ox Eye)",
+          "artista": "Jam City",
+          "obra": "My World (feat. Aidan, Bawo & Ox Eye)",
+          "apple_music": null,
+          "card_r": "2026-09-12",
+          "card_id": "card_005"
+        },
+        {
+          "texto": "Hana Stretton — As It Was Before This",
+          "artista": "Hana Stretton",
+          "obra": "As It Was Before This",
+          "apple_music": null,
+          "card_r": "2026-08-08",
+          "card_id": "card_037"
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_015",
+      "fonte_id": "gorilla_vs_bear",
+      "titulo": "Gorilla vs. Bear's Albums of 2026",
+      "url": "https://www.gorillavsbear.net/gorilla-vs-bears-albums-of-2026/",
+      "resumo": "A fonte apresenta sua lista de discos favoritos de 2026, que ela chama de a lista de fim de ano \"mais subjetivamente correta do mundo\", publicada todo ano desde 2005. Os leitores são convidados a clicar nos links para apoiar os artistas.",
+      "itens": [
+        {
+          "texto": "STAR MOLES — Highway to Hell",
+          "artista": "STAR MOLES",
+          "obra": "Highway to Hell",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "THE CRYING NUDES — DJ",
+          "artista": "THE CRYING NUDES",
+          "obra": "DJ",
+          "apple_music": null,
+          "card_r": "2026-08-15",
+          "card_id": "card_027"
+        },
+        {
+          "texto": "JUMP SOURCE — Fold",
+          "artista": "JUMP SOURCE",
+          "obra": "Fold",
+          "apple_music": null,
+          "card_r": "2026-08-22",
+          "card_id": "card_034"
+        },
+        {
+          "texto": "FINE — Jazz Dreams",
+          "artista": "FINE",
+          "obra": "Jazz Dreams",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "JANA HORN — Jana Horn",
+          "artista": "JANA HORN",
+          "obra": "Jana Horn",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "HEKT — Forever",
+          "artista": "HEKT",
+          "obra": "Forever",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "NASHPAINTS — Everyone Good is Called Molly",
+          "artista": "NASHPAINTS",
+          "obra": "Everyone Good is Called Molly",
+          "apple_music": null,
+          "card_r": "2026-08-15",
+          "card_id": "card_030"
+        },
+        {
+          "texto": "GUN OUTFIT — Process and Reality",
+          "artista": "GUN OUTFIT",
+          "obra": "Process and Reality",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "helllhound — Here in the Valley",
+          "artista": "helllhound",
+          "obra": "Here in the Valley",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "HARMONY INDEX — Lights On",
+          "artista": "HARMONY INDEX",
+          "obra": "Lights On",
+          "apple_music": null,
+          "card_r": "2026-09-12",
+          "card_id": "card_021"
+        },
+        {
+          "texto": "JAM CITY — My World",
+          "artista": "JAM CITY",
+          "obra": "My World",
+          "apple_music": null,
+          "card_r": "2026-09-12",
+          "card_id": "card_005"
+        },
+        {
+          "texto": "ABBEY BLACKWELL — Dream A Day",
+          "artista": "ABBEY BLACKWELL",
+          "obra": "Dream A Day",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "ARMAND HAMMER — Snakes & Ladders",
+          "artista": "ARMAND HAMMER",
+          "obra": "Snakes & Ladders",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "HELEN — Linda's Head",
+          "artista": "HELEN",
+          "obra": "Linda's Head",
+          "apple_music": null,
+          "card_r": "2026-10-24",
+          "card_id": "card_013"
+        },
+        {
+          "texto": "HANA STRETTON — Tiarn",
+          "artista": "HANA STRETTON",
+          "obra": "Tiarn",
+          "apple_music": null,
+          "card_r": "2026-08-08",
+          "card_id": "card_037"
+        },
+        {
+          "texto": "PAYCHEQUE — Paycheque",
+          "artista": "PAYCHEQUE",
+          "obra": "Paycheque",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "JESS WILLIAMSON — A Mile South of Heaven",
+          "artista": "JESS WILLIAMSON",
+          "obra": "A Mile South of Heaven",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "PANDA BEAR + SONIC BOOM — A ? of WHEN",
+          "artista": "PANDA BEAR + SONIC BOOM",
+          "obra": "A ? of WHEN",
+          "apple_music": null,
+          "card_r": "2026-07-18",
+          "card_id": "card_022"
+        },
+        {
+          "texto": "BOYHOOD — I'll Dream InStead",
+          "artista": "BOYHOOD",
+          "obra": "I'll Dream InStead",
+          "apple_music": null,
+          "card_r": "2026-10-10",
+          "card_id": "card_027"
+        },
+        {
+          "texto": "IVY KNIGHT — Iron Mountain",
+          "artista": "IVY KNIGHT",
+          "obra": "Iron Mountain",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "JUNE MCDOOM — Follow the Light",
+          "artista": "JUNE MCDOOM",
+          "obra": "Follow the Light",
+          "apple_music": null,
+          "card_r": "2026-10-31",
+          "card_id": "card_009"
+        },
+        {
+          "texto": "SOPHIA STEL — the greatest album of all time",
+          "artista": "SOPHIA STEL",
+          "obra": "the greatest album of all time",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "TINASHE — Popstar",
+          "artista": "TINASHE",
+          "obra": "Popstar",
+          "apple_music": null,
+          "card_r": "2026-10-03",
+          "card_id": "card_047"
+        },
+        {
+          "texto": "LANCER — Giving Up",
+          "artista": "LANCER",
+          "obra": "Giving Up",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "BUZZY LEE — Shoulder to Shoulder",
+          "artista": "BUZZY LEE",
+          "obra": "Shoulder to Shoulder",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "BFTT — Loving (Pullman Close)",
+          "artista": "BFTT",
+          "obra": "Loving (Pullman Close)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "underscores — U",
+          "artista": "underscores",
+          "obra": "U",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "MARCI — Mask Lady and Late Night Girl",
+          "artista": "MARCI",
+          "obra": "Mask Lady and Late Night Girl",
+          "apple_music": null,
+          "card_r": "2026-09-12",
+          "card_id": "card_015"
+        },
+        {
+          "texto": "LOUKEMAN — Sd-3",
+          "artista": "LOUKEMAN",
+          "obra": "Sd-3",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "AVALON EMERSON — Written Into Changes",
+          "artista": "AVALON EMERSON",
+          "obra": "Written Into Changes",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_016",
+      "fonte_id": "gorilla_vs_bear",
+      "titulo": "Gorilla vs. Bear's Albums of the Year (So Far)",
+      "url": "https://www.gorillavsbear.net/2026-5-gorilla-vs-bears-albums-of-the-year-so-far/",
+      "resumo": "A Gorilla vs. Bear apresenta seus álbuns favoritos do primeiro semestre de 2026, com links para ouvir e comprar no Bandcamp. A lista acompanha uma playlist de melhores músicas do ano, atualizada continuamente.",
+      "itens": [
+        {
+          "texto": "STAR MOLES — Highway to Hell",
+          "artista": "STAR MOLES",
+          "obra": "Highway to Hell",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "JUMP SOURCE — Fold",
+          "artista": "JUMP SOURCE",
+          "obra": "Fold",
+          "apple_music": null,
+          "card_r": "2026-08-22",
+          "card_id": "card_034"
+        },
+        {
+          "texto": "JANA HORN — Jana Horn",
+          "artista": "JANA HORN",
+          "obra": "Jana Horn",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "GUN OUTFIT — Process and Reality",
+          "artista": "GUN OUTFIT",
+          "obra": "Process and Reality",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "helllhound — here in the valley",
+          "artista": "helllhound",
+          "obra": "here in the valley",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "NASHPAINTS — Everyone Good is Called Molly",
+          "artista": "NASHPAINTS",
+          "obra": "Everyone Good is Called Molly",
+          "apple_music": null,
+          "card_r": "2026-08-15",
+          "card_id": "card_030"
+        },
+        {
+          "texto": "ALDOUS HARDING — Train on the Island",
+          "artista": "ALDOUS HARDING",
+          "obra": "Train on the Island",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "PAYCHEQUE — Paycheque",
+          "artista": "PAYCHEQUE",
+          "obra": "Paycheque",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "ABBEY BLACKWELL — Dream A Day",
+          "artista": "ABBEY BLACKWELL",
+          "obra": "Dream A Day",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "MS RAY — Melt",
+          "artista": "MS RAY",
+          "obra": "Melt",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "BUZZY LEE — Shoulder to Shoulder",
+          "artista": "BUZZY LEE",
+          "obra": "Shoulder to Shoulder",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "WIDOWSPEAK — Roses",
+          "artista": "WIDOWSPEAK",
+          "obra": "Roses",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "GEORGIA GETS BY — Heavy Meadow",
+          "artista": "GEORGIA GETS BY",
+          "obra": "Heavy Meadow",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "TARA CLERKIN TRIO — Somewhere Good",
+          "artista": "TARA CLERKIN TRIO",
+          "obra": "Somewhere Good",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "BORN AT MIDNITE — Eternal BAM Nation",
+          "artista": "BORN AT MIDNITE",
+          "obra": "Eternal BAM Nation",
+          "apple_music": null,
+          "card_r": "2026-07-04",
+          "card_id": "card_012"
+        },
+        {
+          "texto": "CARLA DAL FORNO — Confession",
+          "artista": "CARLA DAL FORNO",
+          "obra": "Confession",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "HEKT — Forever",
+          "artista": "HEKT",
+          "obra": "Forever",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "THOMAS DOLLBAUM — Birds of Paradise",
+          "artista": "THOMAS DOLLBAUM",
+          "obra": "Birds of Paradise",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "IVY KNIGHT — Iron Mountain",
+          "artista": "IVY KNIGHT",
+          "obra": "Iron Mountain",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "AVALON EMERSON — Written into Changes",
+          "artista": "AVALON EMERSON",
+          "obra": "Written into Changes",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "MOMOKO GILL — Momoko",
+          "artista": "MOMOKO GILL",
+          "obra": "Momoko",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "HANNAH LEW — Hannah Lew",
+          "artista": "HANNAH LEW",
+          "obra": "Hannah Lew",
+          "apple_music": null,
+          "card_r": "2026-09-26",
+          "card_id": "card_029"
+        },
+        {
+          "texto": "FIGHT BITE — Party",
+          "artista": "FIGHT BITE",
+          "obra": "Party",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "GIA MARGARET — Singing",
+          "artista": "GIA MARGARET",
+          "obra": "Singing",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "LOUKEMAN — Sd-3",
+          "artista": "LOUKEMAN",
+          "obra": "Sd-3",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "CHANEL BEADS — Your Day Will Come",
+          "artista": "CHANEL BEADS",
+          "obra": "Your Day Will Come",
+          "apple_music": null,
+          "card_r": "2026-07-25",
+          "card_id": "card_052"
+        },
+        {
+          "texto": "TWISTED TEENS — Blame the Clown",
+          "artista": "TWISTED TEENS",
+          "obra": "Blame the Clown",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "SLIPPERS — Slippers 08",
+          "artista": "SLIPPERS",
+          "obra": "Slippers 08",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "OTTO BENSON — Peanut",
+          "artista": "OTTO BENSON",
+          "obra": "Peanut",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_017",
+      "fonte_id": "pitchfork_news",
+      "titulo": "This Week's Pitchfork Selects Playlist",
+      "url": "https://pitchfork.com/story/oklou-mike-and-more-this-weeks-pitchfork-selects-playlist/",
+      "resumo": "A playlist semanal da Pitchfork reúne faixas que a equipe ouve obsessivamente, sem um tema único: o único critério é que sejam músicas que a pessoa enviaria com gosto a um amigo. A edição desta semana destaca MIKE, Oklou, Xaviersobased e Junior Boys.",
+      "itens": [
+        {
+          "texto": "Baby Osamaa — Homicide Osamaa",
+          "artista": "Baby Osamaa",
+          "obra": "Homicide Osamaa",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Eric Slick — Talking Too Much",
+          "artista": "Eric Slick",
+          "obra": "Talking Too Much",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Junior Boys — Holding Back Secrets",
+          "artista": "Junior Boys",
+          "obra": "Holding Back Secrets",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Oklou & ROB — The Swirl Ahead",
+          "artista": "Oklou & ROB",
+          "obra": "The Swirl Ahead",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "FaltyDL — True Science",
+          "artista": "FaltyDL",
+          "obra": "True Science",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "MIKE — Mt. Misery",
+          "artista": "MIKE",
+          "obra": "Mt. Misery",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Iiso — Mysterious Boy",
+          "artista": "Iiso",
+          "obra": "Mysterious Boy",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Cute Door — Reality",
+          "artista": "Cute Door",
+          "obra": "Reality",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Xaviersobased — Ignore Da Byxx",
+          "artista": "Xaviersobased",
+          "obra": "Ignore Da Byxx",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Pz' — Miami Heat",
+          "artista": "Pz'",
+          "obra": "Miami Heat",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_018",
+      "fonte_id": "pitchfork_news",
+      "titulo": "6 New Albums You Should Listen to Now",
+      "url": "https://pitchfork.com/story/6-new-albums-you-should-listen-to-now-justice-xaviersobased-and-more/",
+      "resumo": "A Pitchfork apresenta sua seleção semanal de lançamentos significativos disponíveis nos serviços de streaming, em meio a tanta música boa saindo o tempo todo. O destaque é a trilha de GTA VI do Justice, que o texto já chama de possivelmente o melhor videogame do século até agora, inspirada na música dos anos 1980 em Miami.",
+      "itens": [
+        {
+          "texto": "Justice — Grand Theft Auto VI: Original Score",
+          "artista": "Justice",
+          "obra": "Grand Theft Auto VI: Original Score",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Xaviersobased — Mo Control aka Moken Trol",
+          "artista": "Xaviersobased",
+          "obra": "Mo Control aka Moken Trol",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Baby Osamaa — On Tha Run 2",
+          "artista": "Baby Osamaa",
+          "obra": "On Tha Run 2",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Oklou and Rob — In Waves (Official Soundtrack)",
+          "artista": "Oklou and Rob",
+          "obra": "In Waves (Official Soundtrack)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Panda Bear — PB Band Live 25 at Power Station",
+          "artista": "Panda Bear",
+          "obra": "PB Band Live 25 at Power Station",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Ozzy Osbourne & Black Sabbath — Back to the Beginning",
+          "artista": "Ozzy Osbourne & Black Sabbath",
+          "obra": "Back to the Beginning",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_019",
+      "fonte_id": "diy_mag",
+      "titulo": "DIY's Albums of the Year 2026",
+      "url": "https://diymag.com/feature/diy-albums-of-the-year-2026",
+      "resumo": "A DIY apresenta seus Top 10 álbuns de 2026 como uma reação contra algoritmos e o \"AI slop\", que descreve como um \"inferno tecnológico\", e diz que a música desse ano reafirmou a fé na criatividade humana. A lista é votada por seus redatores e destaca a autenticidade e a engenhosidade como critérios.",
+      "itens": [
+        {
+          "texto": "Rachel Chinouriri — I think I spoke too soon",
+          "artista": "Rachel Chinouriri",
+          "obra": "I think I spoke too soon",
+          "apple_music": null,
+          "card_r": "2026-10-03",
+          "card_id": "card_057"
+        },
+        {
+          "texto": "Yard Act — You're Gonna Need A Little Music",
+          "artista": "Yard Act",
+          "obra": "You're Gonna Need A Little Music",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Slayyyter — WOR$T GIRL IN AMERICA",
+          "artista": "Slayyyter",
+          "obra": "WOR$T GIRL IN AMERICA",
+          "apple_music": null,
+          "card_r": "2026-08-01",
+          "card_id": "card_003"
+        },
+        {
+          "texto": "Mitski — Nothing's About To Happen To Me",
+          "artista": "Mitski",
+          "obra": "Nothing's About To Happen To Me",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Gilla Band — Pugnello",
+          "artista": "Gilla Band",
+          "obra": "Pugnello",
+          "apple_music": null,
+          "card_r": "2026-10-03",
+          "card_id": "card_053"
+        },
+        {
+          "texto": "RAYE — THIS MUSIC MAY CONTAIN HOPE.",
+          "artista": "RAYE",
+          "obra": "THIS MUSIC MAY CONTAIN HOPE.",
+          "apple_music": null,
+          "card_r": "2026-11-07",
+          "card_id": "card_002"
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_020",
+      "fonte_id": "diy_mag",
+      "titulo": "The Neu Bulletin",
+      "url": "https://diymag.com/feature/the-neu-bulletin-evelyn-gray-mouth-ulcers-nathalia",
+      "resumo": "O DIY apresenta seu boletim 'Neu' com faixas de novos nomes e artistas em ascensão que a equipe vem ouvindo nas últimas semanas, reunidas também numa playlist. Entre os destaques, a fonte celebra o disco de estreia de Michael Cable, que chega na próxima sexta, e descreve o debut de The Wheel 2! como 'um tesouro de estreia'.",
+      "itens": [
+        {
+          "texto": "Evelyn Gray — Hang in there, baby!",
+          "artista": "Evelyn Gray",
+          "obra": "Hang in there, baby!",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "HoundBack — Ant Hills",
+          "artista": "HoundBack",
+          "obra": "Ant Hills",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Joanie — Flowers In Reno",
+          "artista": "Joanie",
+          "obra": "Flowers In Reno",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Lovice — Cankles",
+          "artista": "Lovice",
+          "obra": "Cankles",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Michael Cable — Dying In Heaven",
+          "artista": "Michael Cable",
+          "obra": "Dying In Heaven",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Mouth Ulcers — The Figure",
+          "artista": "Mouth Ulcers",
+          "obra": "The Figure",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "NATHALIA — Like A B*tch",
+          "artista": "NATHALIA",
+          "obra": "Like A B*tch",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Nine Perfect Lives — Daughter",
+          "artista": "Nine Perfect Lives",
+          "obra": "Daughter",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "of iyrn — IRON",
+          "artista": "of iyrn",
+          "obra": "IRON",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "The Wheel 2! — The Wheel 2",
+          "artista": "The Wheel 2!",
+          "obra": "The Wheel 2",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "mensal"
+    },
+    {
+      "id": "lista_021",
+      "fonte_id": "paste_music",
+      "titulo": "5 songs you need to hear this week",
+      "url": "https://www.pastemagazine.com/music/best-new-songs/best-new-songs-december-17-2026?utm_source=rss&utm_medium=rss&utm_campaign=best-new-songs-december-17-2026",
+      "resumo": "A Paste apresenta sua seleção semanal das cinco melhores músicas novas, destacando \"Mt. Misery\", de MIKE, como Song of the Week, mesmo em dezembro, período que o crítico chama de \"notoriamente morto\" para a indústria. Segundo a fonte, a faixa de MIKE tem um refrão que \"funciona quase como um mantra\", e a lista combina rap, UKG, bedroom pop, psicodelia e indie de sabor invernal.",
+      "itens": [
+        {
+          "texto": "MIKE — Mt. Misery",
+          "artista": "MIKE",
+          "obra": "Mt. Misery",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Angelica Bess, Machinedrum & Daedelus — FAR",
+          "artista": "Angelica Bess, Machinedrum & Daedelus",
+          "obra": "FAR",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "F.G.S. — Listen, The Snow Is Falling",
+          "artista": "F.G.S.",
+          "obra": "Listen, The Snow Is Falling",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Shane Butler — Don't Get Too Comfortable",
+          "artista": "Shane Butler",
+          "obra": "Don't Get Too Comfortable",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Why Bonnie — NY STAR",
+          "artista": "Why Bonnie",
+          "obra": "NY STAR",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_022",
+      "fonte_id": "paste_music",
+      "titulo": "The 10 Best Jazz Albums of 2026",
+      "url": "https://www.pastemagazine.com/music/best-albums/the-10-best-jazz-albums-of-2026?utm_source=rss&utm_medium=rss&utm_campaign=the-10-best-jazz-albums-of-2026",
+      "resumo": "A Paste apresenta seu ranking dos melhores álbuns de jazz de 2026 como parte da temporada de listas de fim de ano, destacando a forte presença da International Anthem e uma releitura de Thelonious Monk. O texto fornecido termina no item 4, então os três primeiros da lista não aparecem. Um dos críticos descreve Magic Object, do Play Time, como um disco que \"não tem pressa\", em que a música envolve o ouvinte sem exigir nada dele.",
+      "itens": [
+        {
+          "texto": "The Messthetics & James Brandon Lewis — Deface the Currency",
+          "artista": "The Messthetics & James Brandon Lewis",
+          "obra": "Deface the Currency",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Henry Solomon — Solo Woodwind",
+          "artista": "Henry Solomon",
+          "obra": "Solo Woodwind",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Damon Locks & D-Composed — Dawning",
+          "artista": "Damon Locks & D-Composed",
+          "obra": "Dawning",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Play Time — Magic Object",
+          "artista": "Play Time",
+          "obra": "Magic Object",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Jeff Parker / ETA IVtet — Happy Today",
+          "artista": "Jeff Parker / ETA IVtet",
+          "obra": "Happy Today",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Immanuel Wilkins Quartet — Live at the Village Vanguard Vol. 1",
+          "artista": "Immanuel Wilkins Quartet",
+          "obra": "Live at the Village Vanguard Vol. 1",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Ahmed — Play Monk",
+          "artista": "Ahmed",
+          "obra": "Play Monk",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_023",
+      "fonte_id": "fader",
+      "titulo": "The Best FADER Mixes of 2026",
+      "url": "https://www.thefader.com/2026/12/18/fader-mix-2026-recap-1morning-underscores",
+      "resumo": "A The FADER relançou sua série de mixes em 2026, após cinco anos de pausa, para destacar DJs, produtores e artistas mais empolgantes da atualidade, de nomes globais a embaixadores regionais, com sets que vão do dançante ao altamente conceitual. O destaque é o mix de 1morning, descrito como \"um flex total\", \"bombástico e cirúrgico\".",
+      "itens": [
+        {
+          "texto": "underscores — FADER Mix",
+          "artista": "underscores",
+          "obra": "FADER Mix",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Serokolo 7 — FADER Mix",
+          "artista": "Serokolo 7",
+          "obra": "FADER Mix",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "1morning — FADER Mix",
+          "artista": "1morning",
+          "obra": "FADER Mix",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Marie Davidson — FADER Mix",
+          "artista": "Marie Davidson",
+          "obra": "FADER Mix",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_024",
+      "fonte_id": "fader",
+      "titulo": "Versace Sirron and Other Songs You Need Right Now",
+      "url": "https://www.thefader.com/2026/12/16/songs-you-need-in-your-life-this-week-december-16-2026",
+      "resumo": "A Fader apresenta uma seleção de faixas que, segundo a publicação, as pessoas precisam ouvir agora, com foco em artistas e sons variados, do rap distorcido ao afrobeat psicodélico. O destaque editorial é o retorno de Faye Wong após 23 anos, que soa, nas palavras da crítica, \"exatamente como os fãs a deixaram em 2003\".",
+      "itens": [
+        {
+          "texto": "xaviersobased — versace sirron",
+          "artista": "xaviersobased",
+          "obra": "versace sirron",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Faye Wong — 塵埃",
+          "artista": "Faye Wong",
+          "obra": "塵埃",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Tempoe feat. Omah Lay & Victony — LISTEN TO MY VOICE",
+          "artista": "Tempoe feat. Omah Lay & Victony",
+          "obra": "LISTEN TO MY VOICE",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Eilish Constance — New York Baby",
+          "artista": "Eilish Constance",
+          "obra": "New York Baby",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Fergie Baby & Fatman Scoop — Harlem 2 Step",
+          "artista": "Fergie Baby & Fatman Scoop",
+          "obra": "Harlem 2 Step",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Cute Door — Reality",
+          "artista": "Cute Door",
+          "obra": "Reality",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Groupie — Movies",
+          "artista": "Groupie",
+          "obra": "Movies",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "yeongseo — nothings promised",
+          "artista": "yeongseo",
+          "obra": "nothings promised",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_025",
+      "fonte_id": "fader",
+      "titulo": "The 20 best rap albums of 2026",
+      "url": "https://www.thefader.com/2026/12/14/best-rap-albums-2026-sk8star-nino-paid",
+      "resumo": "A The FADER apresenta sua lista dos 20 melhores álbuns de rap de 2026, argumentando que o hip-hop está \"mais saudável do que nunca\" e que, apesar do que dizem as paradas e o barulho da internet, o ano foi excelente. Segundo o editor Vivian Medithi, a seleção cobre todo o espectro do gosto da revista no gênero, de Tierra Whack a Molly Santana.",
+      "itens": [
+        {
+          "texto": "jackzebra — Zhuang Zhuang Mixtape",
+          "artista": "jackzebra",
+          "obra": "Zhuang Zhuang Mixtape",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Tierra Whack — WHACK'S MUSEUM",
+          "artista": "Tierra Whack",
+          "obra": "WHACK'S MUSEUM",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Isaiah Rashad — IT'S BEEN AWFUL",
+          "artista": "Isaiah Rashad",
+          "obra": "IT'S BEEN AWFUL",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Slayr — Avant Nova",
+          "artista": "Slayr",
+          "obra": "Avant Nova",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Na-Kel Smith — NAK",
+          "artista": "Na-Kel Smith",
+          "obra": "NAK",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Dani Kiyoko — The Kids Want Sutetchi 3: A Happy Chaos For Everyone",
+          "artista": "Dani Kiyoko",
+          "obra": "The Kids Want Sutetchi 3: A Happy Chaos For Everyone",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Pz' — No Turning Back",
+          "artista": "Pz'",
+          "obra": "No Turning Back",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Don Toliver — OCTANE",
+          "artista": "Don Toliver",
+          "obra": "OCTANE",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Sideshow — TIGRAY FUNK",
+          "artista": "Sideshow",
+          "obra": "TIGRAY FUNK",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Navy Blue — Sir Render",
+          "artista": "Navy Blue",
+          "obra": "Sir Render",
+          "apple_music": null,
+          "card_r": "2026-06-20",
+          "card_id": "card_051"
+        },
+        {
+          "texto": "prettifun — pretti loves u 2",
+          "artista": "prettifun",
+          "obra": "pretti loves u 2",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Blaqbonez — NOMANDIHO: 4TH PRIME",
+          "artista": "Blaqbonez",
+          "obra": "NOMANDIHO: 4TH PRIME",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "YTB Fatt — VERA VOLPE",
+          "artista": "YTB Fatt",
+          "obra": "VERA VOLPE",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_026",
+      "fonte_id": "fader",
+      "titulo": "The best new artists of 2026",
+      "url": "https://www.thefader.com/2026/12/10/best-artists-2026-natanya-liim-ninajirachi",
+      "resumo": "A The FADER apresenta a turma GEN F de 2026, seu grupo anual de artistas emergentes, e critica a ascensão de cada nome pelo que ela revela sobre o momento atual. Tobias Hess destaca que o interesse dos ouvintes por música \"unabashedly fun\" e cheia de coração, em oposição ao niilismo, e a nostalgia da Geração Z, aparecem como sinais culturais relevantes.",
+      "itens": [
+        {
+          "texto": "Sassy 009 — Enemy",
+          "artista": "Sassy 009",
+          "obra": "Enemy",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Feng — Teenage Famous",
+          "artista": "Feng",
+          "obra": "Teenage Famous",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Ninajirachi — Fuck My Computer",
+          "artista": "Ninajirachi",
+          "obra": "Fuck My Computer",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Prostitute — Attempted Martyr",
+          "artista": "Prostitute",
+          "obra": "Attempted Martyr",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Natanya — Daydream",
+          "artista": "Natanya",
+          "obra": "Daydream",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Quiet Light — Blue Angel Sparkling Silver 2",
+          "artista": "Quiet Light",
+          "obra": "Blue Angel Sparkling Silver 2",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Devon Again — skittles",
+          "artista": "Devon Again",
+          "obra": "skittles",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Tiffany Day — SAME LA",
+          "artista": "Tiffany Day",
+          "obra": "SAME LA",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Corridos Ketamina — Ambient Wife",
+          "artista": "Corridos Ketamina",
+          "obra": "Ambient Wife",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Absolutely — Goodbye Glitter",
+          "artista": "Absolutely",
+          "obra": "Goodbye Glitter",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "bunni — No Difference",
+          "artista": "bunni",
+          "obra": "No Difference",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Jae Stephens — Attaboy",
+          "artista": "Jae Stephens",
+          "obra": "Attaboy",
+          "apple_music": null,
+          "card_r": "2026-09-26",
+          "card_id": "card_041"
+        },
+        {
+          "texto": "Liim — A Sunflower Garden in Harlem is Hard To Find",
+          "artista": "Liim",
+          "obra": "A Sunflower Garden in Harlem is Hard To Find",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "anual"
+    },
+    {
+      "id": "lista_027",
+      "fonte_id": "kexp_chart",
+      "titulo": "Top 10 mais tocadas na KEXP",
+      "url": "https://www.kexp.org/playlist/",
+      "resumo": "As músicas mais rodadas pelos DJs da KEXP na semana, computadas de 1933 execuções registradas na API pública da rádio.",
+      "itens": [
+        {
+          "texto": "The Sonics — The Witch (5 plays)",
+          "artista": "The Sonics",
+          "obra": "The Witch",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Brittany Howard & Robert Glasper — Makings of Tomorrow (from the Netflix Film “14TH”) (4 plays)",
+          "artista": "Brittany Howard & Robert Glasper",
+          "obra": "Makings of Tomorrow (from the Netflix Film “14TH”)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Alchemical Sisters — Anytime Sisters Slide (4 plays)",
+          "artista": "Alchemical Sisters",
+          "obra": "Anytime Sisters Slide",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "The War on Drugs — Who’s That (4 plays)",
+          "artista": "The War on Drugs",
+          "obra": "Who’s That",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Butcher Brown — Black Lexus (4 plays)",
+          "artista": "Butcher Brown",
+          "obra": "Black Lexus",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "El Michels Affair & Clairo — Lavender Buds (4 plays)",
+          "artista": "El Michels Affair & Clairo",
+          "obra": "Lavender Buds",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Deki Alem — Pretty Toes (3 plays)",
+          "artista": "Deki Alem",
+          "obra": "Pretty Toes",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Fontaines D.C. — Marianne (3 plays)",
+          "artista": "Fontaines D.C.",
+          "obra": "Marianne",
+          "apple_music": "https://music.apple.com/us/album/marianne/6792085051?i=6792085056&uo=4",
+          "card_r": "2026-12-19",
+          "card_id": "card_003"
+        },
+        {
+          "texto": "Lime Garden — 23 (3 plays)",
+          "artista": "Lime Garden",
+          "obra": "23",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Man/Woman/Chainsaw — Nosedive (3 plays)",
+          "artista": "Man/Woman/Chainsaw",
+          "obra": "Nosedive",
+          "apple_music": null,
+          "card_r": "2026-08-15",
+          "card_id": "card_057"
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_028",
+      "fonte_id": "kexp_chart",
+      "titulo": "Top 10 álbuns mais tocados na KEXP",
+      "url": "https://www.kexp.org/playlist/",
+      "resumo": "Os álbuns com mais faixas em rotação na KEXP na semana — sinal de disco novo em rotação pesada, não só de single forte.",
+      "itens": [
+        {
+          "texto": "Fontaines D.C. — Dopamine Chamber (8 plays)",
+          "artista": "Fontaines D.C.",
+          "obra": "Dopamine Chamber",
+          "apple_music": null,
+          "card_r": "2026-12-19",
+          "card_id": "card_003"
+        },
+        {
+          "texto": "Ghost Funk Orchestra — Yours In The Ranks Of Death (7 plays)",
+          "artista": "Ghost Funk Orchestra",
+          "obra": "Yours In The Ranks Of Death",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "The Sonics — Here Are The Sonics (7 plays)",
+          "artista": "The Sonics",
+          "obra": "Here Are The Sonics",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Alchemical Sisters — Alchemical Sisters (6 plays)",
+          "artista": "Alchemical Sisters",
+          "obra": "Alchemical Sisters",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Leon Bridges — Happiness Anytime (6 plays)",
+          "artista": "Leon Bridges",
+          "obra": "Happiness Anytime",
+          "apple_music": null,
+          "card_r": "2026-10-03",
+          "card_id": "card_054"
+        },
+        {
+          "texto": "Caroline Rose — Gentling the Horse at the Walt Whitman Mall (6 plays)",
+          "artista": "Caroline Rose",
+          "obra": "Gentling the Horse at the Walt Whitman Mall",
+          "apple_music": null,
+          "card_r": "2026-09-12",
+          "card_id": "card_020"
+        },
+        {
+          "texto": "Shabazz Palaces — It’s a Style Sport (6 plays)",
+          "artista": "Shabazz Palaces",
+          "obra": "It’s a Style Sport",
+          "apple_music": null,
+          "card_r": "2026-10-31",
+          "card_id": "card_010"
+        },
+        {
+          "texto": "Dummy — do you love the color of the sky? (6 plays)",
+          "artista": "Dummy",
+          "obra": "do you love the color of the sky?",
+          "apple_music": null,
+          "card_r": "2026-08-15",
+          "card_id": "card_039"
+        },
+        {
+          "texto": "Menahan Street Band — Illusions (6 plays)",
+          "artista": "Menahan Street Band",
+          "obra": "Illusions",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Snoh Aalegra — Legendary Love (5 plays)",
+          "artista": "Snoh Aalegra",
+          "obra": "Legendary Love",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_029",
+      "fonte_id": "kcrw_chart",
+      "titulo": "Top 10 mais tocadas na KCRW",
+      "url": "https://www.kcrw.com/playlists",
+      "resumo": "As músicas mais rodadas pelos DJs da KCRW na semana, computadas de 437 execuções registradas na API pública da rádio.",
+      "itens": [
+        {
+          "texto": "Denzel Curry — Denzel Curry in conversation with Novena Carmel (6 plays)",
+          "artista": "Denzel Curry",
+          "obra": "Denzel Curry in conversation with Novena Carmel",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Fortuno — Day Off (4 plays)",
+          "artista": "Fortuno",
+          "obra": "Day Off",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Elder Island — Bang (3 plays)",
+          "artista": "Elder Island",
+          "obra": "Bang",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "okgiorgio — Liberi liberi (3 plays)",
+          "artista": "okgiorgio",
+          "obra": "Liberi liberi",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Brittany Howard & Robert Glasper — Makings of Tomorrow (3 plays)",
+          "artista": "Brittany Howard & Robert Glasper",
+          "obra": "Makings of Tomorrow",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Homeboy Sandman — Forgive Everybody (3 plays)",
+          "artista": "Homeboy Sandman",
+          "obra": "Forgive Everybody",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Sylvan Esso — Back Again (3 plays)",
+          "artista": "Sylvan Esso",
+          "obra": "Back Again",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Finneas — Finneas in conversation with Novena Carmel (3 plays)",
+          "artista": "Finneas",
+          "obra": "Finneas in conversation with Novena Carmel",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Telemakus — Hands Rejoice! (2 plays)",
+          "artista": "Telemakus",
+          "obra": "Hands Rejoice!",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Cosmo's Midnight — Feelin You (Feat. Sofia D'Angelo) (2 plays)",
+          "artista": "Cosmo's Midnight",
+          "obra": "Feelin You (Feat. Sofia D'Angelo)",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    },
+    {
+      "id": "lista_030",
+      "fonte_id": "kcrw_chart",
+      "titulo": "Top 10 álbuns mais tocados na KCRW",
+      "url": "https://www.kcrw.com/playlists",
+      "resumo": "Os álbuns com mais faixas em rotação na KCRW na semana — sinal de disco novo em rotação pesada, não só de single forte.",
+      "itens": [
+        {
+          "texto": "Stevie Wonder — Songs in the Key of Life (9 plays)",
+          "artista": "Stevie Wonder",
+          "obra": "Songs in the Key of Life",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Denzel Curry — II (6 plays)",
+          "artista": "Denzel Curry",
+          "obra": "II",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Denzel Curry — ii (5 plays)",
+          "artista": "Denzel Curry",
+          "obra": "ii",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Bonobo — Bonobo: Live on KCRW (5 plays)",
+          "artista": "Bonobo",
+          "obra": "Bonobo: Live on KCRW",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Fortuno — Make The Time (4 plays)",
+          "artista": "Fortuno",
+          "obra": "Make The Time",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Elder Island — Hello Baby Okay (3 plays)",
+          "artista": "Elder Island",
+          "obra": "Hello Baby Okay",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Dahi — Black Boy (Alternative) (3 plays)",
+          "artista": "Dahi",
+          "obra": "Black Boy (Alternative)",
+          "apple_music": null,
+          "card_r": "2026-07-11",
+          "card_id": "card_004"
+        },
+        {
+          "texto": "okgiorgio — riflessi riflessi (3 plays)",
+          "artista": "okgiorgio",
+          "obra": "riflessi riflessi",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Brainstory — Shoebox Days (3 plays)",
+          "artista": "Brainstory",
+          "obra": "Shoebox Days",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        },
+        {
+          "texto": "Brittany Howard & Robert Glasper — Makings of Tomorrow (3 plays)",
+          "artista": "Brittany Howard & Robert Glasper",
+          "obra": "Makings of Tomorrow",
+          "apple_music": null,
+          "card_r": null,
+          "card_id": null
+        }
+      ],
+      "tipo_lista": "semanal"
+    }
+  ]
+}
